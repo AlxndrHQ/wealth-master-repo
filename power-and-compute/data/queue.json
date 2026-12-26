@@ -1,0 +1,8 @@
+[
+{"fuel": "Natural gas", "mw": 81086, "projects": 124, "url": "https://www.zeroemissiongrid.com/iso-rto/pjm-interconnection-process-2026/", "key": "1"},
+{"fuel": "Battery storage", "mw": 50072, "projects": 265, "url": "https://www.zeroemissiongrid.com/iso-rto/pjm-interconnection-process-2026/", "key": "2"},
+{"fuel": "Nuclear", "mw": 17606, "projects": 25, "url": "https://www.zeroemissiongrid.com/iso-rto/pjm-interconnection-process-2026/", "key": "3"},
+{"fuel": "Solar", "mw": 9423, "projects": 101, "url": "https://www.zeroemissiongrid.com/iso-rto/pjm-interconnection-process-2026/", "key": "4"},
+{"fuel": "Solar with storage", "mw": 6036, "projects": 29, "url": "https://www.zeroemissiongrid.com/iso-rto/pjm-interconnection-process-2026/", "key": "5"},
+{"fuel": "Wind", "mw": 3519, "projects": 58, "url": "https://www.zeroemissiongrid.com/iso-rto/pjm-interconnection-process-2026/", "key": "6"}
+]

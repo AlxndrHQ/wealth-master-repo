@@ -1,0 +1,7 @@
+[
+{"topic": "Who owns what", "detail": "Utilities such as Dominion and FirstEnergy own the lines. PJM runs them as one system and owns none of it.", "url": "https://ferc.gov/introductory-guide-participation-pjm-processes", "key": "1"},
+{"topic": "Bills", "detail": "PJM's market monitor ties $6.3 billion, or 38%, of the July 2026 auction cost to data centers. That cost is spread across customers in the region.", "url": "https://www.technology.org/2026/12/17/pjm-capacity-auction-data-centers-who-pays-2029/", "key": "2"},
+{"topic": "Supply gap", "detail": "PJM planned a one-time purchase of new supply because of large loads. Federal regulators accepted it in September 2026, then held it until February 2027 over who should pay.", "url": "https://loadfactornews.com/readings/2026/09/30/ferc-suspends-pjm-reliability-backstop-procurement-cost-allocation/", "key": "3"},
+{"topic": "Power cuts for data centers", "detail": "In June 2026 PJM's members rejected every option that would let it cut large users first when supply runs short.", "url": "https://www.americanbar.org/groups/environment_energy_resources/resources/natural-resources-environment/2026-fall/transmission-constraints-interconnection-challenges-data-centers/", "key": "4"},
+{"topic": "New lines", "detail": "PJM decides which big lines the region needs; utilities build and own them. Valley North, the Piedmont line and the MidAtlantic Resiliency Link all came out of that process.", "url": "https://learn.pjm.com/three-priorities/planning-for-the-future", "key": "5"}
+]

@@ -1,0 +1,6 @@
+[
+{"state": "Pennsylvania", "made": 245.7, "used": 143.4, "net": 102.3, "key": "1", "url": "https://www.eia.gov/electricity/data/eia923/"},
+{"state": "West Virginia", "made": 53.4, "used": 33.7, "net": 19.7, "key": "2", "url": "https://www.eia.gov/electricity/data/eia923/"},
+{"state": "Maryland", "made": 37.5, "used": 59.6, "net": -22.2, "key": "3", "url": "https://www.eia.gov/electricity/data/eia923/"},
+{"state": "Virginia", "made": 106.2, "used": 147.6, "net": -41.4, "key": "4", "url": "https://www.eia.gov/electricity/data/eia923/"}
+]
