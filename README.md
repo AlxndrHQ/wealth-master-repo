@@ -11,13 +11,13 @@ One front door to every sister project. `index.html` is a single static page, in
 | 05 | Black Business Directory | https://alxndrhq.github.io/black-business-directory/ | [black-business-directory](https://github.com/AlxndrHQ/black-business-directory) |
 | 06 | Ground Truth | https://alxndrhq.github.io/pg-county-land-map/ | [pg-county-land-map](https://github.com/AlxndrHQ/pg-county-land-map) |
 | 07 | Semiconductor Earnings | https://alxndrhq.github.io/Semiconductor-Earnings-Discussion/ | [Semiconductor-Earnings-Discussion](https://github.com/AlxndrHQ/Semiconductor-Earnings-Discussion) |
-| 08 | Power & Compute | https://alxndrhq.github.io/wealth-master-repo/power-and-compute/ | `power-and-compute/` in this repo |
+| 08 | Power & Compute | https://alxndrhq.github.io/power-and-compute/ | [power-and-compute](https://github.com/AlxndrHQ/power-and-compute) |
 
 ## Adding a project
 
 Add an entry to the `GROUPS` array near the bottom of `index.html` (`name`, `sub`, `repo`, `desc`, and optionally a `path` such as `#/map`). Add a line drawing for the repo to `ART` below it; without one the card shows a dashed box.
 
-Older looks are kept in `archive/`.
+Older looks are kept in `archive/`. `404.html` forwards old `wealth-master-repo/power-and-compute/` links to the project's own site.
 
 ## Linking back from each site
 
