@@ -25,6 +25,7 @@ All folders are siblings of this one, under `/Users/stevenjr./Documents/Document
 | Black Business Directory | `Black Business Directory /black-business-directory` (the outer folder name has a trailing space and is not a repo) | black-business-directory | Static; data is embedded between `/*DATA-START*/` and `/*DATA-END*/` in `index.html`, plus `places.json` |
 | Ground Truth | `Real Estate Map` | pg-county-land-map | GitHub Actions deploys only `web/`. Read its `CLAUDE.md` and `HANDOFF.md` first |
 | Semiconductor Earnings | `Semiconductor Earnings Discussion` | Semiconductor-Earnings-Discussion | Vite + React + Tailwind. Actions runs `npm ci && npm run build` and deploys `dist/`. The Finnhub key is in the repo secret `VITE_FINNHUB_KEY`. Automated, see below |
+| Power & Compute | `power-and-compute/` in this folder | wealth-master-repo | Static single page. Data is embedded between `/*DATA-START*/` and `/*DATA-END*/`. Every row carries a `url` source, so keep that when adding rows |
 
 The six D3 sites share one design system (Iowan serif, JetBrains Mono, bronze accent, `theme` localStorage key). A change to shared style or the header should usually go to all six. The semiconductor site has its own dark, Obsidian-style design.
 
