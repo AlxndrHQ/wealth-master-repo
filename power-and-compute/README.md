@@ -26,4 +26,4 @@ County names are written `Loudoun, VA`. Several in one row are joined with `; `.
 
 ## Two looks, one set of data
 
-`index.html` is the original look. `blueprint.html` is the same page in the Algos & Co. slide style (gradient headlines, graph paper, line drawings). `tools/build.py` embeds `data/*.json` in both. If a fixed sentence outside the DATA markers has to change, change it in both files.
+`index.html` is the main page, in the Algos & Co. slide style (gradient headlines, graph paper, line drawings). `classic.html` is the same page in the original serif look, kept as a fallback. `tools/build.py` embeds `data/*.json` in both. If a fixed sentence outside the DATA markers has to change, change it in both files. `blueprint.html` only redirects to the main page. Frozen copies are in `../archive/`.

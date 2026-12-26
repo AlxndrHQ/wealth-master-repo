@@ -1,6 +1,6 @@
 # AlxndrHQ — Master Index
 
-One front door to every sister project. `index.html` is a single static page, styled like the other sites, that links to each project's live GitHub Pages site and its repo.
+One front door to every sister project. `index.html` is a single static page, in the Algos & Co. slide style, that links to each project's live GitHub Pages site and its repo.
 
 | # | Project | Live site | Repo |
 |---|---|---|---|
@@ -15,7 +15,9 @@ One front door to every sister project. `index.html` is a single static page, st
 
 ## Adding a project
 
-Add an entry to the `GROUPS` array near the bottom of `index.html` (`name`, `sub`, `repo`, `desc`, and optionally `hue` and a `path` such as `#/map`).
+Add an entry to the `GROUPS` array near the bottom of `index.html` (`name`, `sub`, `repo`, `desc`, and optionally a `path` such as `#/map`). Add a line drawing for the repo to `ART` below it; without one the card shows a dashed box.
+
+Older looks are kept in `archive/`.
 
 ## Linking back from each site
 

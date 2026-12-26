@@ -4,7 +4,7 @@ import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGES = [ROOT / "index.html", ROOT / "blueprint.html"]  # same data, two looks
+PAGES = [ROOT / "index.html", ROOT / "classic.html"]  # same data, two looks
 NO_URL = {"meta", "grid_plants", "grid_lines", "utilities"}  # bulk federal data, credited in the page footer
 STAGES = {"projects": {"Operating", "Under construction", "Approved", "In review", "Announced", "Stopped"},
           "energy": {"Operating", "In service", "Under construction", "Approved", "In review", "Filed", "Planned"}}

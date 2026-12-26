@@ -27,7 +27,7 @@ All folders are siblings of this one, under `/Users/stevenjr./Documents/Document
 | Semiconductor Earnings | `Semiconductor Earnings Discussion` | Semiconductor-Earnings-Discussion | Vite + React + Tailwind. Actions runs `npm ci && npm run build` and deploys `dist/`. The Finnhub key is in the repo secret `VITE_FINNHUB_KEY`. Automated, see below |
 | Power & Compute | `power-and-compute/` in this folder | wealth-master-repo | Static single page. Edit `power-and-compute/data/*.json`, then run `python3 power-and-compute/tools/build.py` (never hand-edit the embedded data). See its `README.md` |
 
-The six D3 sites share one design system (Iowan serif, JetBrains Mono, bronze accent, `theme` localStorage key). A change to shared style or the header should usually go to all six. The semiconductor site has its own dark, Obsidian-style design.
+The six D3 sites share one design system (Iowan serif, JetBrains Mono, bronze accent, `theme` localStorage key). A change to shared style or the header should usually go to all six. The semiconductor site has its own dark, Obsidian-style design. Since 2026-12-26 this Master Index and Power & Compute use the Algos & Co. slide style instead (white or near-black ground, gold-to-blue gradient headlines, graph paper, line drawings, Inter and Playfair Display). Older looks are in `archive/`; see its README before restoring or redesigning. Power & Compute has its own Drive folder; see `power-and-compute/CLAUDE.md`.
 
 ## Automation (Semiconductor Earnings)
 
