@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Check data/*.json and embed it in index.html. Run from anywhere: python3 power-and-compute/tools/build.py"""
+"""Check data/*.json and embed it in every page in PAGES. Run from anywhere: python3 power-and-compute/tools/build.py"""
 import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGE = ROOT / "index.html"
+PAGES = [ROOT / "index.html", ROOT / "blueprint.html"]  # same data, two looks
 NO_URL = {"meta", "grid_plants", "grid_lines", "utilities"}  # bulk federal data, credited in the page footer
 STAGES = {"projects": {"Operating", "Under construction", "Approved", "In review", "Announced", "Stopped"},
           "energy": {"Operating", "In service", "Under construction", "Approved", "In review", "Filed", "Planned"}}
 GATES = {"Paused", "Board vote needed", "By right in set zones", "State law can bypass county", "Township by township", "Rules not checked yet"}
 
-html = PAGE.read_text(encoding="utf-8")
-m = re.search(r"/\*DATA-START\*/\nconst DATA = (\{.*?\});\n/\*DATA-END\*/", html, re.S)
-if not m:
-    sys.exit("DATA markers not found in index.html")
-old = json.loads(m.group(1))
+MARKS = re.compile(r"/\*DATA-START\*/\nconst DATA = (\{.*?\});\n/\*DATA-END\*/", re.S)
+pages = {p: p.read_text(encoding="utf-8") for p in PAGES}
+for p, html in pages.items():
+    if not MARKS.search(html):
+        sys.exit(f"DATA markers not found in {p.name}")
+old = json.loads(MARKS.search(pages[PAGES[0]]).group(1))
 data, errors = {}, []
 for name in old:
     try:
@@ -41,12 +42,17 @@ for name in old:
 if errors:
     sys.exit("Not built:\n" + "\n".join(errors))
 blob = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-new = html[:m.start(1)] + blob + html[m.end(1):]
+new = {}
+for p, html in pages.items():
+    m = MARKS.search(html)
+    new[p] = html[:m.start(1)] + blob + html[m.end(1):]
 if "--check" in sys.argv:
-    print("in sync" if new == html else "index.html is out of date: run without --check")
-    sys.exit(new != html)
-PAGE.write_text(new, encoding="utf-8")
+    stale = [p.name for p in PAGES if new[p] != pages[p]]
+    print("out of date: " + ", ".join(stale) + ". Run without --check" if stale else "in sync")
+    sys.exit(bool(stale))
+for p in PAGES:
+    p.write_text(new[p], encoding="utf-8")
 for name in data:
     if name != "geo" and len(data[name]) != len(old[name]):
         print(f"{name}: {len(old[name])} -> {len(data[name])} rows")
-print("built", len(new), "bytes")
+print("built", ", ".join(p.name for p in PAGES))

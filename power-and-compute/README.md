@@ -23,3 +23,7 @@ Every row keeps the same fields as its neighbors, a unique `key`, and an https `
 | `geo`, `grid_plants`, `grid_lines`, `utilities` | Bulk federal data. Leave these alone in weekly updates |
 
 County names are written `Loudoun, VA`. Several in one row are joined with `; `.
+
+## Two looks, one set of data
+
+`index.html` is the original look. `blueprint.html` is the same page in the Algos & Co. slide style (gradient headlines, graph paper, line drawings). `tools/build.py` embeds `data/*.json` in both. If a fixed sentence outside the DATA markers has to change, change it in both files.
